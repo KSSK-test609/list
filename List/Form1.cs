@@ -32,7 +32,7 @@ namespace List
             LstList.Items.Clear();
             sum = 0;
         }
-
+         
         private void CboItem_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (CboItem.SelectedIndex == 0)
